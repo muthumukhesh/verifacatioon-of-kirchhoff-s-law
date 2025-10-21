@@ -29,6 +29,8 @@
 ![WhatsApp Image 2025-10-21 at 20 46 36_ef06ed70](https://github.com/user-attachments/assets/f39c7815-cf80-40a9-8977-7450a8614646)
 
 
+![WhatsApp Image 2025-10-21 at 20 48 22_6b2392d8](https://github.com/user-attachments/assets/7238d32a-4c16-4b69-a83a-fc707ef2e30d)
+
 
 
 
@@ -51,6 +53,12 @@
  *5.Reduce the RPS to its minimum value and switch OFF the supply.*
   
  *6.Using the tabulated values, verify Kirchoff’s laws practically, and verify it theoretically.*
+
+ ![WhatsApp Image 2025-10-21 at 20 48 22_576d1bf0](https://github.com/user-attachments/assets/932597e1-6aa0-4770-88cf-54ac1cf57c56)
+
+ ![WhatsApp Image 2025-10-21 at 20 48 21_3a4003b2](https://github.com/user-attachments/assets/701fb14a-1693-49c6-a6e6-28bd82ce145d)
+
+
 
 **RESULT:**
 
